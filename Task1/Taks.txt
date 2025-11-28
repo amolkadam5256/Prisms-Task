@@ -1,0 +1,31 @@
+Create a simple student registration form UI in React.
+Send me screenshots or a short video + the code link.
+
+
+
+npm create vite@latest student-registration-form 
+
+Need to install the following packages:
+create-vite@8.2.0
+Ok to proceed? (y)
+
+
+> npx
+> create-vite student-registration-form
+
+│
+◇  Select a framework:
+│  React
+│
+◇  Select a variant:
+│  JavaScript
+│
+◇  Use rolldown-vite (Experimental)?:
+│  No
+│
+◇  Install with npm and start now?
+│  Yes
+│
+◇  Scaffolding project in C:\Users\Admin\Desktop\Prisms Task\Task1\student-registration-form...
+│
+◇  Installing dependencies with npm...
